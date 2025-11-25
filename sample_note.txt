@@ -1,0 +1,3 @@
+This project references the uploaded sample file at: /mnt/data/Webmail Sorter.exe
+
+Place your file there to use the 'Use Uploaded Sample' button in the GUI.
